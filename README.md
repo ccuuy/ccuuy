@@ -13,7 +13,7 @@ Interested in agent harnesses, infrastructure, post-training, and security.
 
 ### Security research
 
-Found and reported 100+ memory-safety bugs in Rust crates, including five RUSTSEC advisories (Oct 2025):
+Found and reported 100+ memory-safety bugs in Rust crates, including five RUSTSEC advisories:
 
 - [RUSTSEC-2025-0105](https://rustsec.org/advisories/RUSTSEC-2025-0105.html) — `direct_ring_buffer`
 - [RUSTSEC-2025-0106](https://rustsec.org/advisories/RUSTSEC-2025-0106.html) — `orx-pinned-vec`
