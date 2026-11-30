@@ -6,9 +6,9 @@ Interested in agent harnesses, infrastructure, post-training, and security.
 
 ### Projects I'm Interested In
 
-- [SGLang](https://github.com/sgl-project/sglang) — [#51481](https://github.com/sgl-project/sglang/pull/51481): bounded dynamic chunk profiling by free KV capacity (merged).
-- [PraisonAI](https://github.com/MervinPraison/PraisonAI): context compaction, sync-wrapper tool results, Responses conversation reuse, MCP progress streaming.
-- [opencode](https://github.com/anomalyco/opencode): disambiguated reused tool call IDs.
+- [SGLang](https://github.com/sgl-project/sglang): fast serving framework for large language models and vision language models.
+- [PraisonAI](https://github.com/MervinPraison/PraisonAI): multi-agent framework for building AI agents.
+- [opencode](https://github.com/anomalyco/opencode): AI coding agent for the terminal.
 - [verl](https://github.com/volcengine/verl): flexible, efficient RL post-training framework for LLMs.
 
 ### Security research
