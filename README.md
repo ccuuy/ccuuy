@@ -8,7 +8,6 @@ Interested in agent harnesses, infrastructure, post-training, and security.
 
 - [SGLang](https://github.com/sgl-project/sglang): fast serving framework for large language models and vision language models.
 - [PraisonAI](https://github.com/MervinPraison/PraisonAI): multi-agent framework for building AI agents.
-- [opencode](https://github.com/anomalyco/opencode): AI coding agent for the terminal.
 - [verl](https://github.com/volcengine/verl): flexible, efficient RL post-training framework for LLMs.
 
 ### Security research
