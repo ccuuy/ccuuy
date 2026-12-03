@@ -10,6 +10,10 @@ Interested in agent harnesses, infrastructure, post-training, and security.
 - [PraisonAI](https://github.com/MervinPraison/PraisonAI): multi-agent framework for building AI agents.
 - [verl](https://github.com/volcengine/verl): flexible, efficient RL post-training framework for LLMs.
 
+### Kaggle
+
+- [ccuuuuy](https://www.kaggle.com/ccuuuuy): Silver medal in Gemma 4.
+
 ### Security research
 
 Found and reported 100+ memory-safety bugs in Rust crates, including five RUSTSEC advisories:
