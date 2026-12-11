@@ -6,7 +6,7 @@ Interested in agent harnesses, infrastructure, post-training, and security.
 
 ### Kaggle
 
-- [ccuuuuy](https://www.kaggle.com/ccuuuuy): Silver medal in Gemma 4.
+- [ccuuuuy](https://www.kaggle.com/ccuuuuy)
 
 ### Security research
 
