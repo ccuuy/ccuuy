@@ -4,12 +4,6 @@ Software engineer working on AI agents.
 
 Interested in agent harnesses, infrastructure, post-training, and security.
 
-### Projects I'm Interested In
-
-- [SGLang](https://github.com/sgl-project/sglang): fast serving framework for large language models and vision language models.
-- [PraisonAI](https://github.com/MervinPraison/PraisonAI): multi-agent framework for building AI agents.
-- [verl](https://github.com/volcengine/verl): flexible, efficient RL post-training framework for LLMs.
-
 ### Kaggle
 
 - [ccuuuuy](https://www.kaggle.com/ccuuuuy): Silver medal in Gemma 4.
